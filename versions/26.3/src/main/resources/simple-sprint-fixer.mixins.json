@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.simplesprintfixer.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"LocalPlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

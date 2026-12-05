@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "simple-sprint-fixer",
+	"version": "${version}",
+	"name": "Simple Sprint Fixer",
+	"description": "A simple and lightweight minecraft mod that fixes sprint",
+	"authors": [
+		"SimpleSprintFixer"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.simplesprintfixer.SimpleSprintFixerClient"
+		]
+	},
+	"mixins": [
+		"simple-sprint-fixer.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.1 <=26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
