@@ -21,13 +21,13 @@ import com.mojang.blaze3d.platform.InputConstants;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.client.KeyMapping;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 
 public class SimpleSprintFixerClient implements ClientModInitializer {
 	public static final String MOD_ID = "simple-sprint-fixer";
 
 	public static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(
-		ResourceLocation.fromNamespaceAndPath(MOD_ID, "main")
+		Identifier.fromNamespaceAndPath(MOD_ID, "main")
 	);
 
 	public static final KeyMapping ALWAYS_SPRINT_KEY = KeyBindingHelper.registerKeyBinding(
